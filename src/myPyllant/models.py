@@ -550,11 +550,11 @@ class DomesticHotWater(MyPyllantDataClass):
     current_special_function: (
         DHWCurrentSpecialFunction | DHWCurrentSpecialFunctionVRC700
     )
-    max_setpoint: float
-    min_setpoint: float
     operation_mode_dhw: DHWOperationMode | DHWOperationModeVRC700
     time_program_dhw: DHWTimeProgram
     time_program_circulation_pump: DHWTimeProgram
+    max_setpoint: float | None = None
+    min_setpoint: float | None = None
     current_dhw_temperature: float | None = None
     tapping_setpoint: float | None = None
 
